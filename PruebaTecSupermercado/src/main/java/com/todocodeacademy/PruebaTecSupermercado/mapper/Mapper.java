@@ -32,7 +32,7 @@ public class Mapper {
 
         var detalle = venta.getDetalle().stream().map(det ->
                 DetalleVentaDTO.builder()
-                        .id(det.getProd().getId())
+                        .id(det.getId())
                         .nombreProd(det.getProd().getNombre())
                         .cantProd(det.getCantProd())
                         .precio(det.getPrecio())
