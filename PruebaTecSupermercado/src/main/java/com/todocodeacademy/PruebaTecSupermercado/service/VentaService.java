@@ -62,7 +62,6 @@ public class VentaService implements IVentaService{
         vent.setFecha(ventaDto.getFecha());
         vent.setEstado(ventaDto.getEstado());
         vent.setSucursal(suc);
-        vent.setTotal(ventaDto.getTotal());
 
          // La lista de detalles
         // --> Acá están los productos
@@ -88,6 +87,9 @@ public class VentaService implements IVentaService{
         }
         //Seteamos la lista de detalle Venta
         vent.setDetalle(detalles);
+
+        //Seteamos el totalCalculado a la venta
+        vent.setTotal(totalCalculado);
 
         //guardamos en la BD
         vent = ventaRepo.save(vent);
